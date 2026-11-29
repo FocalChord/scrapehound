@@ -239,21 +239,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:FHFD4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-11-23T11:23:49+00:00",
-    "id": "FHFD4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-11-29",
-    "price": "899.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished MacBook Neo Apple A18 Pro chip \u2014 Citrus",
-    "url": "https://www.apple.com/au/shop/product/fhfd4x/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FHFE4X/A": {
     "attrs": {},
     "currency": "AUD",
