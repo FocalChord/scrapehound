@@ -13,7 +13,7 @@ permissions:
 
 jobs:
   probe:
-    runs-on: ubuntu-latest
+    runs-on: ubuntu-24.04   # patchright cannot install browser deps on 26.04 (ubuntu-latest) yet
     steps:
       - uses: actions/checkout@v4
       - uses: astral-sh/setup-uv@v5
