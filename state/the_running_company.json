@@ -3,7 +3,6 @@
     "attrs": {
       "brand": "New Balance",
       "sizes_in_stock": [
-        8.0,
         8.5,
         9.0,
         9.5,
@@ -12,8 +11,7 @@
         11.0,
         11.5,
         12.0,
-        13.0,
-        15.0
+        13.0
       ],
       "width": "4E"
     },
@@ -22,7 +20,7 @@
     "id": "14732534153588",
     "image": "https://cdn.shopify.com/s/files/1/0720/5424/3645/files/M880K15_2_9cb8f31a-eedb-4bd5-9672-c23302fe8614.jpg?v=1749174783",
     "in_stock": true,
-    "last_seen": "2026-10-19",
+    "last_seen": "2026-12-16",
     "price": "230.00",
     "source": "the_running_company",
     "title": "Mens New Balance Fresh Foam X 880 V15 (4E Extra Wide)",
@@ -101,7 +99,7 @@
         "price": "230.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Black",
           "Size": "11.5"
@@ -133,7 +131,7 @@
         "price": "230.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Black",
           "Size": "15"
@@ -141,7 +139,7 @@
         "price": "230.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Black White Reflection",
           "Size": "8"
@@ -245,7 +243,7 @@
         "price": "230.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Vintage Indigo / Stoneware",
           "Size": "11"
@@ -309,7 +307,7 @@
         "price": "230.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Vintage Indigo / Stoneware",
           "Size": "12"
@@ -333,7 +331,7 @@
         "price": "230.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Fennel Seed With Bayberry",
           "Size": "8"
@@ -347,7 +345,6 @@
     "attrs": {
       "brand": "New Balance",
       "sizes_in_stock": [
-        8.0,
         9.0,
         9.5,
         10.0,
@@ -355,6 +352,7 @@
         11.0,
         11.5,
         12.0,
+        13.0,
         14.0
       ],
       "width": "4E"
@@ -364,7 +362,7 @@
     "id": "15218186256756",
     "image": "https://cdn.shopify.com/s/files/1/0720/5424/3645/files/M8604M8_203_7d608e85-3891-4d34-9710-bd6602cd9275.jpg?v=1783297893",
     "in_stock": true,
-    "last_seen": "2026-10-19",
+    "last_seen": "2026-12-16",
     "price": "250.00",
     "source": "the_running_company",
     "title": "Mens New Balance Fresh Foam X 860v15 (4E Extra Wide)",
@@ -523,7 +521,7 @@
         "price": "250.00"
       },
       {
-        "available": false,
+        "available": true,
         "options": {
           "Color": "Black / Faded Black",
           "Size": "13"
@@ -715,7 +713,7 @@
         "price": "250.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Black / Silver Metallic",
           "Size": "11"
@@ -795,10 +793,66 @@
         "price": "250.00"
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Color": "Black with Bayberry",
           "Size": "8"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": false,
+        "options": {
+          "Color": "Black with Bayberry",
+          "Size": "12"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": false,
+        "options": {
+          "Color": "Black with Bayberry",
+          "Size": "15"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": false,
+        "options": {
+          "Color": "Slate Grey / Alkaline Green",
+          "Size": "8"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": true,
+        "options": {
+          "Color": "Slate Grey / Alkaline Green",
+          "Size": "11"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": true,
+        "options": {
+          "Color": "Slate Grey / Alkaline Green",
+          "Size": "10"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": true,
+        "options": {
+          "Color": "Slate Grey / Alkaline Green",
+          "Size": "9.5"
+        },
+        "price": "250.00"
+      },
+      {
+        "available": true,
+        "options": {
+          "Color": "Slate Grey / Alkaline Green",
+          "Size": "12"
         },
         "price": "250.00"
       }

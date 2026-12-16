@@ -25,11 +25,11 @@
     "id": "M57449501",
     "image": "https://www.rebelsport.com.au/dw/image/v2/BBRV_PRD/on/demandware.static/-/Sites-srg-internal-master-catalog/default/dw8d54a4e1/images/57449501/Rebel_57449501_whitenavy_hi-res.jpg?sw=1000&sh=1000&sm=fit&q=80",
     "in_stock": true,
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-16",
     "price": "139.99",
     "source": "rebel",
-    "title": "New Balance 624 V5 4E Mens Cross Training Shoes",
-    "url": "https://www.rebelsport.com.au/p/new-balance-624-v5-4e-mens-cross-training-shoes-M57449501.html",
+    "title": "New Balance 624 V5 4E Extra Wide Fit Mens Cross Training Shoes",
+    "url": "https://www.rebelsport.com.au/p/new-balance-624-v5-4e-extra-wide-fit-mens-cross-training-shoes-M57449501.html",
     "variants": [
       {
         "available": true,
@@ -83,13 +83,6 @@
       {
         "available": true,
         "options": {
-          "Size": "11.5"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
           "Size": "12"
         },
         "price": null
@@ -128,6 +121,13 @@
           "Size": "9"
         },
         "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "11.5"
+        },
+        "price": null
       }
     ],
     "was_price": null
@@ -159,11 +159,11 @@
     "id": "M57449601",
     "image": "https://www.rebelsport.com.au/dw/image/v2/BBRV_PRD/on/demandware.static/-/Sites-srg-internal-master-catalog/default/dw99446121/images/57449601/Rebel_57449601_black_hi-res.jpg?sw=1000&sh=1000&sm=fit&q=80",
     "in_stock": true,
-    "last_seen": "2026-10-22",
+    "last_seen": "2026-12-16",
     "price": "139.99",
     "source": "rebel",
-    "title": "New Balance 624 V5 4E Mens Cross Training Shoes",
-    "url": "https://www.rebelsport.com.au/p/new-balance-624-v5-4e-mens-cross-training-shoes-M57449601.html",
+    "title": "New Balance 624 V5 4E Extra Wide Fit Mens Cross Training Shoes",
+    "url": "https://www.rebelsport.com.au/p/new-balance-624-v5-4e-extra-wide-fit-mens-cross-training-shoes-M57449601.html",
     "variants": [
       {
         "available": true,
@@ -272,5 +272,239 @@
       }
     ],
     "was_price": null
+  },
+  "rebel:M75159301": {
+    "attrs": {
+      "brand": "New Balance",
+      "sizes_in_stock": [
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        12.5,
+        13.0
+      ],
+      "width": "4E"
+    },
+    "currency": "AUD",
+    "first_seen": "2026-12-16T03:06:37+00:00",
+    "id": "M75159301",
+    "image": "https://www.rebelsport.com.au/dw/image/v2/BBRV_PRD/on/demandware.static/-/Sites-srg-internal-master-catalog/default/dw6c482641/images/75159301/Rebel_75159301_blackwhite_hi-res.jpg?sw=1000&sh=1000&sm=fit&q=80",
+    "in_stock": true,
+    "last_seen": "2026-12-16",
+    "price": "114.99",
+    "source": "rebel",
+    "title": "New Balance 880 V15 4E Extra Wide Fit Mens Running Shoes",
+    "url": "https://www.rebelsport.com.au/p/new-balance-880-v15-4e-extra-wide-fit-mens-running-shoes-M75159301.html",
+    "variants": [
+      {
+        "available": true,
+        "options": {
+          "Size": "8"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "8.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "9"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "9.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "10"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "10.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "11"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "11.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "12"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "12.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "13"
+        },
+        "price": null
+      }
+    ],
+    "was_price": "229.99"
+  },
+  "rebel:M75159401": {
+    "attrs": {
+      "brand": "New Balance",
+      "sizes_in_stock": [
+        7.5,
+        8.0,
+        8.5,
+        9.0,
+        9.5,
+        10.0,
+        10.5,
+        11.0,
+        11.5,
+        12.0,
+        13.0,
+        14.0,
+        15.0
+      ],
+      "width": "4E"
+    },
+    "currency": "AUD",
+    "first_seen": "2026-12-16T03:06:37+00:00",
+    "id": "M75159401",
+    "image": "https://www.rebelsport.com.au/dw/image/v2/BBRV_PRD/on/demandware.static/-/Sites-srg-internal-master-catalog/default/dwfcd1452c/images/75159401/Rebel_75159401_black_hi-res.jpg?sw=1000&sh=1000&sm=fit&q=80",
+    "in_stock": true,
+    "last_seen": "2026-12-16",
+    "price": "114.99",
+    "source": "rebel",
+    "title": "New Balance 880 V15 4E Extra Wide Fit Mens Running Shoes",
+    "url": "https://www.rebelsport.com.au/p/new-balance-880-v15-4e-extra-wide-fit-mens-running-shoes-M75159401.html",
+    "variants": [
+      {
+        "available": true,
+        "options": {
+          "Size": "7.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "8"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "8.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "9"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "9.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "10"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "10.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "11"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "11.5"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "12"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "13"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "14"
+        },
+        "price": null
+      },
+      {
+        "available": true,
+        "options": {
+          "Size": "15"
+        },
+        "price": null
+      }
+    ],
+    "was_price": "229.99"
   }
 }
