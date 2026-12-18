@@ -59,21 +59,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:FDHE4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-11-30T12:28:00+00:00",
-    "id": "FDHE4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-18",
-    "price": "1779.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 8\u2011Core GPU \u2014 Midnight",
-    "url": "https://www.apple.com/au/shop/product/fdhe4x/a",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FDHF4X/A": {
     "attrs": {},
     "currency": "AUD",
@@ -86,21 +71,6 @@
     "source": "apple_refurb_mac",
     "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Midnight",
     "url": "https://www.apple.com/au/shop/product/fdhf4x/a",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:FDHG4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-15T08:58:48+00:00",
-    "id": "FDHG4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za2g5TUQzL21jdWI1S2Qzb0NoYWtienArYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-18",
-    "price": "2419.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Midnight",
-    "url": "https://www.apple.com/au/shop/product/fdhg4x/a",
     "variants": [],
     "was_price": null
   },
@@ -359,21 +329,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:FGEC4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-15T08:58:48+00:00",
-    "id": "FGEC4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-spaceblack-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpYnNSbmd1eG5SQ2hJT2p2dGxDNGJlNXc3cktFeUtxVnN6Nmh5SDVyeU96Nm5ZdDMremx3N21EQS9OQlBTRXgxeUFKSGpwS2IzbW9GRnhuTmJPeUJKa0xXcXVqdkEwa1dyZWtYOGQzeVl6SUs&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-18",
-    "price": "4839.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 16-inch MacBook\u00a0Pro Apple\u00a0M5\u00a0Pro chip with 18\u2011Core CPU and 20\u2011Core GPU \u2014 Space Black",
-    "url": "https://www.apple.com/au/shop/product/fgec4x/a/refurbished-16-inch-macbook-pro-apple-m5-pro-chip-with-18%E2%80%91core-cpu-and-20%E2%80%91core-gpu-space-black",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FGED4X/A": {
     "attrs": {},
     "currency": "AUD",
@@ -404,21 +359,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:FHFC4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-17T11:58:01+00:00",
-    "id": "FHFC4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYllDQUIwMnV0STF0WFRmN05vUUc0cjhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXFJa1Evbk5jTUkvY1BFNEk1c3RMc3Q&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-18",
-    "price": "1059.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished MacBook Neo Apple A18 Pro chip with Touch ID \u2014 Silver",
-    "url": "https://www.apple.com/au/shop/product/fhfc4x/a/refurbished-macbook-neo-apple-a18-pro-chip-with-touch-id-silver",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FHFD4X/A": {
     "attrs": {},
     "currency": "AUD",
@@ -431,21 +371,6 @@
     "source": "apple_refurb_mac",
     "title": "Refurbished MacBook Neo Apple A18 Pro chip \u2014 Citrus",
     "url": "https://www.apple.com/au/shop/product/fhfd4x/a/refurbished-macbook-neo-apple-a18-pro-chip-citrus",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:FHFE4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-17T11:58:01+00:00",
-    "id": "FHFE4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-neo-a18-pro-citrus-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=VFV6RG10eUMvaGwrUDMrSzU2QS8xYWpuTGF1UmZlWm1DcjRzeXRHRjdCWDhnQUluTWJMZ2VwalpRSFRFOWUxSEl3b0s2NGZJaTNFMHFCa1lhUnljaE92MHhUK1hWTUpnN0poZDNVWCtHMXBBTXV1QjdZaWlad1FOUExYQ0F4MXo&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-18",
-    "price": "1059.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished MacBook Neo Apple A18 Pro chip with Touch ID \u2014 Citrus",
-    "url": "https://www.apple.com/au/shop/product/fhfe4x/a/refurbished-macbook-neo-apple-a18-pro-chip-with-touch-id-citrus",
     "variants": [],
     "was_price": null
   },
