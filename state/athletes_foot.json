@@ -24,7 +24,7 @@
     "id": "M8604M84E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8604m8_2_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "249.99",
     "source": "athletes_foot",
     "title": "New Balance 860 V15 (4E X Wide) Mens",
@@ -168,7 +168,7 @@
     "id": "M8604OB4E.GRY",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8604ob_2_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "169.99",
     "source": "athletes_foot",
     "title": "New Balance 860 V15 (4E X Wide) Mens",
@@ -289,146 +289,6 @@
     ],
     "was_price": "249.99"
   },
-  "athletes_foot:M86057G4E.BLK": {
-    "attrs": {
-      "brand": "New Balance",
-      "sizes_in_stock": [
-        8.0,
-        8.5,
-        9.0,
-        9.5,
-        10.5,
-        11.5,
-        12.5
-      ],
-      "width": "4E"
-    },
-    "currency": "AUD",
-    "first_seen": "2026-06-10T15:00:29+00:00",
-    "id": "M86057G4E.BLK",
-    "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m86057g_2_2.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
-    "in_stock": true,
-    "last_seen": "2026-12-19",
-    "price": "169.99",
-    "source": "athletes_foot",
-    "title": "New Balance 860 V15 (4E X Wide) Mens",
-    "url": "https://www.theathletesfoot.com.au/new-balance-860-v15-4e-x-wide-mens-black-silver-metallic.html",
-    "variants": [
-      {
-        "available": false,
-        "options": {
-          "Size": "10"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "10.5"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "11"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "11.5"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "12"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "12.5"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "13"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "14"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "15"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "16"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "7"
-        },
-        "price": null
-      },
-      {
-        "available": false,
-        "options": {
-          "Size": "7.5"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "8"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "8.5"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "9"
-        },
-        "price": null
-      },
-      {
-        "available": true,
-        "options": {
-          "Size": "9.5"
-        },
-        "price": null
-      }
-    ],
-    "was_price": "249.99"
-  },
   "athletes_foot:M8605OQ4E.GRY": {
     "attrs": {
       "brand": "New Balance",
@@ -451,7 +311,7 @@
     "id": "M8605OQ4E.GRY",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8605oq_203.jpeg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "169.99",
     "source": "athletes_foot",
     "title": "New Balance 860 V15 (4E X Wide) Mens",
@@ -604,7 +464,7 @@
     "id": "M8607GW4E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8607gw_203.jpeg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "249.99",
     "source": "athletes_foot",
     "title": "New Balance 860 V15 (4E X Wide) Mens ",
@@ -750,7 +610,7 @@
     "id": "M8609HY4E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8609hy_203.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "249.99",
     "source": "athletes_foot",
     "title": "New Balance 860 V15 (4E X Wide) Mens",
@@ -893,7 +753,7 @@
     "id": "M860K144E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m860k14_2_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "149.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 860 V14 (4E X-Wide) Mens",
@@ -1038,7 +898,7 @@
     "id": "M860N144E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m860n14_2_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "139.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 860 V14 (4E X-Wide) Mens ",
@@ -1181,7 +1041,7 @@
     "id": "M88049P4E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m88049p_2_1_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "229.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 880 V16 (4E X Wide) Mens",
@@ -1327,7 +1187,7 @@
     "id": "M8805HV4E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8805hv_2_1_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "229.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 880 V16 (4E X Wide) Mens",
@@ -1465,7 +1325,7 @@
     "id": "M8807NL4E.GRN",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8807nl_2.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "114.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 880 V15 (4E X Wide) Mens",
@@ -1610,7 +1470,7 @@
     "id": "M8809FB4E.BLU",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m8809fb_2_1.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "229.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 880 V16 (4E X Wide) Mens",
@@ -1751,7 +1611,7 @@
     "id": "M880B154E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/8/m880b15_2_2.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "114.99",
     "source": "athletes_foot",
     "title": "New Balance Fresh Foam X 880 V15 (4E X-Wide) Mens",
@@ -1885,8 +1745,7 @@
         11.0,
         11.5,
         12.0,
-        13.0,
-        14.0
+        13.0
       ],
       "width": "4E"
     },
@@ -1895,7 +1754,7 @@
     "id": "MX608BB54E.BLK",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/x/mx608bb5_2_6.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "139.99",
     "source": "athletes_foot",
     "title": "New Balance 608 V5 (4E X Wide) Mens",
@@ -1986,7 +1845,7 @@
         "price": null
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Size": "14"
         },
@@ -2018,7 +1877,7 @@
     "id": "MX608WN54E.WHT",
     "image": "https://www.theathletesfoot.com.au/media/catalog/product/m/x/mx608wn5_2_3.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=",
     "in_stock": true,
-    "last_seen": "2026-12-19",
+    "last_seen": "2026-12-20",
     "price": "139.99",
     "source": "athletes_foot",
     "title": "New Balance 608 V5 (4E X Wide) Mens",
