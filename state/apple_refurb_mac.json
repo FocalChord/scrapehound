@@ -1,19 +1,4 @@
 {
-  "apple_refurb_mac:FC6A4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-23T00:49:59+00:00",
-    "id": "FC6A4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-starlight-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FIL1lITVpkM2ZCOENYUFlZWGs3bk1CcGVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3ZaQkFTR0NQQmJNbWJSbGwrYUY0MENWZWZKZEpnTUg2bTJtOU9qU1hvcWw&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-25",
-    "price": "1879.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M4 chip with 10\u2011Core CPU and 10\u2011Core GPU - Starlight",
-    "url": "https://www.apple.com/au/shop/product/fc6a4x/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-starlight",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FC6V4X/A": {
     "attrs": {},
     "currency": "AUD",
