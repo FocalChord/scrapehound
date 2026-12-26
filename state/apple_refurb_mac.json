@@ -104,21 +104,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:FDVF4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-23T09:15:23+00:00",
-    "id": "FDVF4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3UkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3NINnpIaFd1b2FVRXV6MmZ6R3RQakc1dDgvV3BhU1hoSzFPUEZjam5HQ2g&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-26",
-    "price": "2759.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 15-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Starlight",
-    "url": "https://www.apple.com/au/shop/product/fdvf4x/a",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FDVH4X/A": {
     "attrs": {},
     "currency": "AUD",
@@ -131,21 +116,6 @@
     "source": "apple_refurb_mac",
     "title": "Refurbished 15-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Midnight",
     "url": "https://www.apple.com/au/shop/product/fdvh4x/a",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:FDVN4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-21T13:38:04+00:00",
-    "id": "FDVN4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3N2bUhydGh0ZkR5VStUeFJQakFuU1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-26",
-    "price": "2759.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 15-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Midnight",
-    "url": "https://www.apple.com/au/shop/product/fdvn4x/a",
     "variants": [],
     "was_price": null
   },
@@ -599,36 +569,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:G1H90X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-23T00:49:59+00:00",
-    "id": "G1H90X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-skyblue-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FINVUvTlk5V2lDV2FaRTlna2QycTZYRnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFdMZ1c4OEEvclZ2SVN6Zk5mOStDU2c&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-26",
-    "price": "2259.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M4 chip with 10\u2011Core CPU and 10\u2011Core GPU - Sky Blue",
-    "url": "https://www.apple.com/au/shop/product/g1h90x/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-sky-blue",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:G1H93X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-23T00:49:59+00:00",
-    "id": "G1H93X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m4-skyblue-202503?wid=800&hei=800&fmt=webp&qlt=90&.v=WlpoUU93OHdhdkJvNmxqdWVVY1FINVUvTlk5V2lDV2FaRTlna2QycTZYRnNOODhnSjhaWkRCNnpWVzlJdWpGdjl4VGJTa0Z6K25XajlIZ3dxUWxxaFdMZ1c4OEEvclZ2SVN6Zk5mOStDU2c&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-26",
-    "price": "2519.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M4 chip with 10\u2011Core CPU and 10\u2011Core GPU - Sky Blue",
-    "url": "https://www.apple.com/au/shop/product/g1h93x/a/refurbished-13-inch-macbook-air-apple-m4-chip-with-10%E2%80%91core-cpu-and-10%E2%80%91core-gpu-sky-blue",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:G1JVJX/A": {
     "attrs": {},
     "currency": "AUD",
@@ -674,21 +614,6 @@
     "variants": [],
     "was_price": null
   },
-  "apple_refurb_mac:G1LT0X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-21T13:38:04+00:00",
-    "id": "G1LT0X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-starlight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3UkdDVVZSQmZhUmNkQnlYZ0RMQUJGQmVFR3BNVCtOSS9iaVo4aVVFYkF3VnlPWjFvdU5EZVdwUnRCZ2RHSDBFS3NINnpIaFd1b2FVRXV6MmZ6R3RQakc1dDgvV3BhU1hoSzFPUEZjam5HQ2g&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-26",
-    "price": "2369.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 15-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Starlight",
-    "url": "https://www.apple.com/au/shop/product/g1lt0x/a",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:G1LU1X/A": {
     "attrs": {},
     "currency": "AUD",
@@ -731,21 +656,6 @@
     "source": "apple_refurb_mac",
     "title": "Refurbished 16-inch MacBook\u00a0Pro Apple\u00a0M5\u00a0Max chip with 18\u2011Core CPU and 40\u2011Core GPU, Nano-texture display \u2014 Silver",
     "url": "https://www.apple.com/au/shop/product/g1my3x/a/refurbished-16-inch-macbook-pro-apple-m5-max-chip-with-18%E2%80%91core-cpu-and-40%E2%80%91core-gpu-nano-texture-display-silver",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:G1MY9X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-21T13:38:04+00:00",
-    "id": "G1MY9X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mbp16-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=TGFvMzVxTG1qaGZ0MGErRmlGQ3ZpVWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm04eUdUdmRjVUdsdUVmZzJlSDc2WVk&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-26",
-    "price": "13369.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 16-inch MacBook\u00a0Pro Apple\u00a0M5\u00a0Max chip with 18\u2011Core CPU and 40\u2011Core GPU, Nano-texture display \u2014 Silver",
-    "url": "https://www.apple.com/au/shop/product/g1my9x/a/refurbished-16-inch-macbook-pro-apple-m5-max-chip-with-18%E2%80%91core-cpu-and-40%E2%80%91core-gpu-nano-texture-display-silver",
     "variants": [],
     "was_price": null
   },
