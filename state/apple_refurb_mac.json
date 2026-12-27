@@ -1,19 +1,4 @@
 {
-  "apple_refurb_mac:FDH84X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-11-30T12:28:00+00:00",
-    "id": "FDH84X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba13-m5-silver-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=NkFvZHZ6L2RKYi9tTHovZkJ0VkVXRWttVlFCOEUrN0xiSDJ5REt1Z3lzK09wQXdCN3lGYWkxbXNwOVQ5K1pwWUR5ZVpDdUpVU08vSGU1ZXgwbmQ5Rm5vRmR5N1k0RWNXeWI2UUNjbHVoRHc&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-27",
-    "price": "2169.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 13-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Silver",
-    "url": "https://www.apple.com/au/shop/product/fdh84x/a",
-    "variants": [],
-    "was_price": null
-  },
   "apple_refurb_mac:FDHC4X/A": {
     "attrs": {},
     "currency": "AUD",
@@ -86,21 +71,6 @@
     "source": "apple_refurb_mac",
     "title": "Refurbished 15-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Starlight",
     "url": "https://www.apple.com/au/shop/product/fdve4x/a",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:FDVH4X/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-21T13:38:04+00:00",
-    "id": "FDVH4X/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mba15-m5-midnight-202606?wid=800&hei=800&fmt=webp&qlt=90&.v=RzRDeEhDSzJOVmhSUDI1ZktlVUQ3VzRmWUN2dytQNlNRK0RPVlA1N2Y3N05PUGtsSXhYYzQzWGhCbHQ5VVJhS0ZXZzlzM2cwVmJseGdsS3RYT09za3N2bUhydGh0ZkR5VStUeFJQakFuU1IrYWpGdS9XeFgvbS9ITnNYOEhYaG4&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-27",
-    "price": "2119.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished 15-inch MacBook\u00a0Air Apple\u00a0M5 chip with 10\u2011Core CPU and 10\u2011Core GPU \u2014 Midnight",
-    "url": "https://www.apple.com/au/shop/product/fdvh4x/a",
     "variants": [],
     "was_price": null
   },
@@ -566,21 +536,6 @@
     "source": "apple_refurb_mac",
     "title": "Refurbished Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, 10Gb Ethernet ",
     "url": "https://www.apple.com/au/shop/product/g1jvkx/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-10Gb-Ethernet-",
-    "variants": [],
-    "was_price": null
-  },
-  "apple_refurb_mac:G1KZCX/A": {
-    "attrs": {},
-    "currency": "AUD",
-    "first_seen": "2026-12-16T04:04:48+00:00",
-    "id": "G1KZCX/A",
-    "image": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/refurb-mac-mini-pro-202501?wid=800&hei=800&fmt=webp&qlt=90&.v=MUZqZ3JUM0g1Wk9tcDV3bml3ODVUYU1ZTzY4RFpJSTBEWE10WnU3Y0lFS25zSXdJWE5qWENkcDE2MnZHK1ptc3JiOFZFN3FUV0tKQTBFRm1maXhPRDlwdnRJditNRFBWdkM0dkhYaTY4MUU&traceId=1",
-    "in_stock": true,
-    "last_seen": "2026-12-27",
-    "price": "3139.00",
-    "source": "apple_refurb_mac",
-    "title": "Refurbished Mac mini Apple M4 Pro Chip with 14-Core CPU and 20-Core GPU, Gigabit Ethernet ",
-    "url": "https://www.apple.com/au/shop/product/g1kzcx/a/Refurbished-Mac-mini-Apple-M4-Pro-Chip-with-14-Core-CPU-and-20-Core-GPU-Gigabit-Ethernet-",
     "variants": [],
     "was_price": null
   },
