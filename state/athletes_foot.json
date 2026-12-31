@@ -297,6 +297,7 @@
         8.5,
         9.0,
         9.5,
+        10.0,
         10.5,
         11.5,
         12.0,
@@ -316,7 +317,7 @@
     "url": "https://www.theathletesfoot.com.au/new-balance-860-v15-4e-x-wide-mens-grey-matter-sea-salt.html",
     "variants": [
       {
-        "available": false,
+        "available": true,
         "options": {
           "Size": "10"
         },
@@ -884,7 +885,8 @@
         11.0,
         11.5,
         12.0,
-        13.0
+        13.0,
+        14.0
       ],
       "width": "4E"
     },
@@ -991,7 +993,7 @@
         "price": null
       },
       {
-        "available": false,
+        "available": true,
         "options": {
           "Size": "14"
         },
@@ -1316,8 +1318,7 @@
         9.0,
         9.5,
         10.0,
-        11.5,
-        12.0
+        11.5
       ],
       "width": "4E"
     },
@@ -1403,7 +1404,7 @@
         "price": null
       },
       {
-        "available": true,
+        "available": false,
         "options": {
           "Size": "12"
         },
